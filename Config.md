@@ -15,6 +15,7 @@ The Default Config File:
     "showNode": false,
     "showNodeCP": true
   },
+  "pincodeEnabled": false,
   "installerPassword": "nodecp",
   "NEWS": {
     "rss": true,
@@ -124,6 +125,8 @@ The Default Config File:
 `Config.version` = An object that contains version settings.  
 `Config.version.showNode` = Whether or not to show your NodeJS Version on the footer.  
 `Config.version.showNodeCP` = Whether or not to show your nodecp Version on the footer.  
+
+`Config.pincodeEnabled` = Whether or not the pincode system should be used when login/register.  
 
 `Config.installerPassword` = The password for the nodecp tables installer.  
 
